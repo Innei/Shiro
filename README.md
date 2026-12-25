@@ -161,9 +161,7 @@ docker compose pull
 
 ## :heart: 致谢与许可
 
-**© 2026 Innei** - 本项目采用 AGPLv3 许可证，并附加特定的商业使用条件。
-
-使用本项目需要遵循 [附加条款和条件](ADDITIONAL_TERMS.md)。
+**© 2024–2026 Innei 及贡献者** — 本项目采用 [MIT 许可证](./LICENSE)。第三方代码、依赖及资源保留各自的许可证及版权声明。
 
 ---
 
